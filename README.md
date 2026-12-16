@@ -81,6 +81,7 @@ This repository focuses on the intersection of:
 - SiliconCompiler: A distributed approach to silicon compilation
 - METRICS2.1 and Flow Tuning in the IEEE CEDA Robust Design Flow and OpenROAD ICCAD Special Session Pape
 - CircuitOps: An ML Infrastructure Enabling Generative AI for VLSI Circuit Optimization
+- Silicon Verdict: Open arithmetic and DSP benchmark, iCEBreaker prototype and paired IHP test macro that freezes predictions before evaluating a later stage (pre-silicon pilot) https://github.com/nazeeh111/Silicon-Verdict
 
 ### **1.3 AI for EDA Dataset**
 - Circuitnet: An open-source dataset for machine learning in vlsi cad applications with improved domain-specific evaluation metric and learning strategies  
